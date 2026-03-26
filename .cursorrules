@@ -1,0 +1,9 @@
+# BEHAVIORAL INSTRUCTION
+At the completion of every task where you modify code or create files, you MUST end your response with this exact checklist:
+
+---
+### 🚦 Safety Check
+1. **Does the app load?** (Check localhost)
+2. **If YES:** Type `keep` in the terminal to save.
+3. **If NO:** Type `toss` in the terminal to undo.
+---

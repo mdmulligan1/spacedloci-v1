@@ -1,0 +1,1 @@
+Project Rules: 1. Use ts-fsrs for scheduling. 2. Z-Axis determines Level (Red=0, White=-5). 3. No external embedding APIs (use local hash). 4. Use Tailwind for Glassmorphism. 5. Do not use automated browser tools for verification unless explicitly requested; the user will perform verification manually.

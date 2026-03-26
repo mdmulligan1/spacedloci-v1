@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            width: 320px;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background: #1a1a1c;
+            color: #f5f5f7;
+            padding: 20px;
+        }
+
+        h1 {
+            font-size: 18px;
+            font-weight: 700;
+            margin-bottom: 4px;
+            letter-spacing: -0.02em;
+        }
+
+        .subtitle {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 20px;
+        }
+
+        .status-row {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 12px;
+            padding: 12px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+        }
+
+        .dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            flex-shrink: 0;
+        }
+
+        .dot.green {
+            background: #22c55e;
+            box-shadow: 0 0 8px #22c55e;
+        }
+
+        .dot.red {
+            background: #ef4444;
+            box-shadow: 0 0 8px #ef4444;
+        }
+
+        .dot.gray {
+            background: #6b7280;
+        }
+
+        .status-label {
+            font-size: 13px;
+            font-weight: 500;
+        }
+
+        .status-value {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.6);
+            margin-left: auto;
+        }
+
+        .queue-info {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.5);
+            padding: 8px 12px;
+            background: rgba(255, 255, 255, 0.03);
+            border-radius: 8px;
+            margin-bottom: 12px;
+        }
+
+        .instructions {
+            font-size: 12px;
+            color: rgba(255, 255, 255, 0.4);
+            line-height: 1.5;
+            padding: 12px;
+            border-top: 1px solid rgba(255, 255, 255, 0.06);
+            margin-top: 8px;
+        }
+
+        .instructions strong {
+            color: #10b981;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            margin-bottom: 8px;
+        }
+
+        .sync-btn {
+            background: #3b82f6;
+            color: #fff;
+        }
+
+        .sync-btn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Guaranti Memori</h1>
+    <p class="subtitle">SpacedLoci Flashcard Companion</p>
+
+    <div class="status-row">
+        <div class="dot" id="statusDot"></div>
+        <span class="status-label" id="statusLabel">Checking...</span>
+        <span class="status-value" id="modelName"></span>
+    </div>
+
+    <div class="queue-info" id="queueInfo">
+        Queued cards: checking...
+    </div>
+
+    <button class="sync-btn" id="syncBtn">Sync Settings from SpacedLoci</button>
+
+    <div class="instructions">
+        <strong>How to use:</strong> Highlight any text on a webpage and press <strong>Enter</strong> to instantly
+        generate flashcards using your configured AI model.
+        <br><br>
+        Cards are queued and will appear in SpacedLoci when you open it.
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+
+</html>
